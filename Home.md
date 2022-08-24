@@ -1,1 +1,1 @@
-Welcome to the Keithdavid360 wiki!
+Keith David is a Senior Digital Marketing Strategist at [360 App Services Inc](https://360appservices.com). The leading Mobile app design and development company around the world. He's passionate about online businesses and helping others build their online presence.
